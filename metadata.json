@@ -1,0 +1,6 @@
+{
+  "name": "Workspace Architect",
+  "description": "An interactive 4-phase AI workspace starter kit for beginners to translate ideas into specs, vault prompts, bundle code, fix bugs, generate app skeletons, customize UI, and launch local tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
